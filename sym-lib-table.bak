@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "nRF52832") (type "KiCad") (uri "/Users/sebastian/Documents/BLE_Module/Symbols/NRF52832-QFAA-R.kicad_sym") (options "") (descr ""))
+)
