@@ -2235,7 +2235,7 @@
 			)
 			(symbol "NRF52832-CIAA-R_1_0"
 				(pin passive line
-					(at 1.27 -50.8 90)
+					(at 5.08 -50.8 90)
 					(length 5.08)
 					(name "DEC2"
 						(effects
@@ -2253,7 +2253,7 @@
 					)
 				)
 				(pin passive line
-					(at -27.94 -36.83 0)
+					(at -16.51 -50.8 90)
 					(length 5.08)
 					(name "DEC4"
 						(effects
@@ -2271,7 +2271,7 @@
 					)
 				)
 				(pin power_out line
-					(at -19.05 -50.8 90)
+					(at -27.94 -39.37 0)
 					(length 5.08)
 					(name "DCC"
 						(effects
@@ -2307,7 +2307,7 @@
 					)
 				)
 				(pin passive line
-					(at -12.7 -50.8 90)
+					(at -6.35 -50.8 90)
 					(length 5.08)
 					(name "DEC3"
 						(effects
@@ -2715,19 +2715,9 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "DC to DC Convertor"
-		(exclude_from_sim no)
-		(at 53.086 102.87 0)
-		(effects
-			(font
-				(size 2.54 2.54)
-			)
-		)
-		(uuid "016752ad-d3fc-4573-b89d-36b0abc036b3")
-	)
 	(text "Internal Regulator Decoupling Capacitors"
 		(exclude_from_sim no)
-		(at 123.444 144.78 0)
+		(at 119.38 141.986 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2848,12 +2838,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5e2b5f17-8870-4705-93b3-98d47b4206d6")
-	)
-	(junction
-		(at 69.85 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8d3f586f-07f6-499d-82b9-e561e39564e0")
 	)
 	(junction
 		(at 72.39 62.23)
@@ -2997,16 +2981,6 @@
 	)
 	(wire
 		(pts
-			(xy 90.17 118.11) (xy 81.28 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0054f4a5-fb83-449b-bdc5-6c88a2dd23ac")
-	)
-	(wire
-		(pts
 			(xy 44.45 52.07) (xy 44.45 57.15)
 		)
 		(stroke
@@ -3024,16 +2998,6 @@
 			(type default)
 		)
 		(uuid "08b5a735-02a3-474b-ba2d-8c9e84fc9aa9")
-	)
-	(wire
-		(pts
-			(xy 69.85 124.46) (xy 69.85 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b9b89fb-d278-4260-a401-e842b2f0c090")
 	)
 	(wire
 		(pts
@@ -3057,17 +3021,17 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 114.3) (xy 43.18 114.3)
+			(xy 101.6 132.08) (xy 101.6 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "16957582-4418-4afc-9a55-883ff9faf62b")
+		(uuid "143d2162-c932-4474-811c-e3d1d8734ab5")
 	)
 	(wire
 		(pts
-			(xy 105.41 132.08) (xy 105.41 166.37)
+			(xy 111.76 132.08) (xy 111.76 166.37)
 		)
 		(stroke
 			(width 0)
@@ -3104,16 +3068,6 @@
 			(type default)
 		)
 		(uuid "2968befd-764a-4dde-b9d4-c03f45a8170d")
-	)
-	(wire
-		(pts
-			(xy 43.18 114.3) (xy 43.18 115.57)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d3273fa-5e9a-425c-8104-1206a9e48b36")
 	)
 	(wire
 		(pts
@@ -3177,16 +3131,6 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 114.3) (xy 69.85 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "434c7a0f-a67c-4f50-83ff-13b7c0f8c841")
-	)
-	(wire
-		(pts
 			(xy 90.17 63.5) (xy 80.01 63.5)
 		)
 		(stroke
@@ -3237,16 +3181,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 132.08) (xy 72.39 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5e67f318-043d-4c79-968c-803a02efaebf")
-	)
-	(wire
-		(pts
 			(xy 138.43 33.02) (xy 138.43 30.48)
 		)
 		(stroke
@@ -3254,16 +3188,6 @@
 			(type default)
 		)
 		(uuid "6084558e-36f0-4049-8c1a-c350b341a03f")
-	)
-	(wire
-		(pts
-			(xy 81.28 118.11) (xy 81.28 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "623e7110-197c-40c9-941d-1779bae0c78e")
 	)
 	(wire
 		(pts
@@ -3357,16 +3281,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 132.08) (xy 80.01 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a13ef48d-5e89-4c61-b245-ef616c8e9b1d")
-	)
-	(wire
-		(pts
 			(xy 44.45 72.39) (xy 44.45 67.31)
 		)
 		(stroke
@@ -3457,16 +3371,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 123.19) (xy 43.18 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d37ab89b-cb77-4711-9305-01ad3ddd2533")
-	)
-	(wire
-		(pts
 			(xy 71.12 57.15) (xy 77.47 57.15)
 		)
 		(stroke
@@ -3527,16 +3431,6 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 116.84) (xy 69.85 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6d9dca8-b2d4-4125-8cf5-5083b1f7d663")
-	)
-	(wire
-		(pts
 			(xy 124.46 30.48) (xy 119.38 30.48)
 		)
 		(stroke
@@ -3547,7 +3441,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.38 132.08) (xy 119.38 166.37)
+			(xy 123.19 132.08) (xy 123.19 158.75)
 		)
 		(stroke
 			(width 0)
@@ -3605,16 +3499,6 @@
 		)
 		(uuid "06541f8e-3609-477c-a2e3-b3bd136c0944")
 	)
-	(label "DCC"
-		(at 91.44 132.08 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "1a8bc538-6411-4f5c-af7b-bf77fa3b9e64")
-	)
 	(label "XC1"
 		(at 83.82 50.8 0)
 		(effects
@@ -3636,7 +3520,7 @@
 		(uuid "21db4863-821a-4594-a555-eddb1045272d")
 	)
 	(label "DEC2"
-		(at 119.38 157.48 270)
+		(at 123.19 149.86 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3675,6 +3559,16 @@
 		)
 		(uuid "40decbd0-5ddf-434f-b0dc-1ff42ca55845")
 	)
+	(label "DEC4"
+		(at 90.17 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "5fc2044a-f94d-479f-9af0-a63e7da32190")
+	)
 	(label "ANT"
 		(at 151.13 73.66 0)
 		(effects
@@ -3695,18 +3589,8 @@
 		)
 		(uuid "7d7ebe07-f602-4794-aceb-fb126dcd8ffc")
 	)
-	(label "DEC4"
-		(at 43.18 114.3 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "98845f82-127c-4a8d-9813-48e1f9fb4b1d")
-	)
 	(label "DEC3"
-		(at 105.41 157.48 270)
+		(at 111.76 157.48 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4049,7 +3933,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 105.41 170.18 0)
+		(at 111.76 170.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4059,7 +3943,7 @@
 		(dnp no)
 		(uuid "186c63de-c835-486b-86ed-f1920b98b476")
 		(property "Reference" "C3"
-			(at 100.584 168.148 0)
+			(at 106.934 168.148 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4070,7 +3954,7 @@
 			)
 		)
 		(property "Value" "100 pF, NP0, ±5%"
-			(at 90.678 173.736 0)
+			(at 105.156 172.974 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4081,7 +3965,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 106.3752 173.99 0)
+			(at 112.7252 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4092,7 +3976,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 170.18 0)
+			(at 111.76 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4103,7 +3987,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 105.41 170.18 0)
+			(at 111.76 170.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4123,87 +4007,6 @@
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
 					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 76.2 132.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2b1f7858-58fc-4ef6-a676-8ee96d37c51a")
-		(property "Reference" "L5"
-			(at 69.088 132.842 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10 µH, IDC,min = 50 mA, ±20%"
-			(at 84.074 129.794 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0603_1608Metric"
-			(at 76.2 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 76.2 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f24a35ba-3b89-44e2-9d21-ba6015d0aa8e")
-		)
-		(pin "2"
-			(uuid "1115892b-6ae4-4ca9-af63-2d164bd6b09a")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "L5")
 					(unit 1)
 				)
 			)
@@ -4575,87 +4378,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:L")
-		(at 69.85 120.65 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "379b154a-bf63-46bf-a791-ffa7b32effc2")
-		(property "Reference" "L4"
-			(at 68.072 108.966 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "15 nH, High frequency, ±10%"
-			(at 52.324 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 69.85 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 69.85 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 69.85 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9c1a746d-789b-4747-842c-9017cae5e27a")
-		)
-		(pin "2"
-			(uuid "7a30d4ad-7fac-4c83-a3ff-dcc6585cab31")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "L4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VDD")
 		(at 160.02 54.61 0)
 		(unit 1)
@@ -4735,7 +4457,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 105.41 173.99 0)
+		(at 111.76 173.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4746,7 +4468,7 @@
 		(fields_autoplaced yes)
 		(uuid "3a6a9152-e831-40f5-8a62-b6860f5378f1")
 		(property "Reference" "#PWR06"
-			(at 105.41 180.34 0)
+			(at 111.76 180.34 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4757,7 +4479,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 105.41 179.07 0)
+			(at 111.76 179.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4767,7 +4489,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 105.41 173.99 0)
+			(at 111.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4778,7 +4500,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 105.41 173.99 0)
+			(at 111.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4789,7 +4511,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 105.41 173.99 0)
+			(at 111.76 173.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4891,8 +4613,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 43.18 127 0)
+		(lib_id "Device:C")
+		(at 101.6 161.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4900,10 +4622,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "51364568-a8e8-42bf-a8b4-13ac92a344b5")
-		(property "Reference" "#PWR04"
-			(at 43.18 133.35 0)
+		(uuid "404cb8e6-01f8-4819-9c24-169adebb0b0a")
+		(property "Reference" "C4"
+			(at 95.504 160.782 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.0 µF, X5R, ±5%"
+			(at 93.726 164.338 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 102.5652 165.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4913,18 +4656,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 43.18 132.08 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 43.18 127 0)
+		(property "Datasheet" "https://www.johansondielectrics.com/part/QSCF500Q1R2B1GV001T/pdf/"
+			(at 101.6 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4934,19 +4667,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 43.18 127 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 43.18 127 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 101.6 161.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4957,12 +4679,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "7836b01b-869f-4bd9-9dd3-26ba0989a6a5")
+			(uuid "2bd8e0bd-145a-4103-9439-4b03ae4b9863")
+		)
+		(pin "2"
+			(uuid "bbd0bc5d-562b-4496-aab3-6fcc8ada2a98")
 		)
 		(instances
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "#PWR04")
+					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -5138,7 +4863,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 119.38 173.99 0)
+		(at 123.19 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5149,7 +4874,7 @@
 		(fields_autoplaced yes)
 		(uuid "6d1124b6-12fb-400a-929b-22946e98f8ee")
 		(property "Reference" "#PWR03"
-			(at 119.38 180.34 0)
+			(at 123.19 172.72 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5160,7 +4885,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 119.38 179.07 0)
+			(at 123.19 171.45 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5170,7 +4895,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 119.38 173.99 0)
+			(at 123.19 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5181,7 +4906,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 173.99 0)
+			(at 123.19 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5192,7 +4917,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 119.38 173.99 0)
+			(at 123.19 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5529,7 +5254,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 119.38 170.18 0)
+		(at 123.19 162.56 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5539,7 +5264,7 @@
 		(dnp no)
 		(uuid "76afa028-b986-4d63-a0c2-088403b48411")
 		(property "Reference" "C2"
-			(at 112.776 168.148 0)
+			(at 116.586 160.528 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5550,7 +5275,7 @@
 			)
 		)
 		(property "Value" "100 pF, NP0, ±5%"
-			(at 112.522 172.212 0)
+			(at 115.57 164.592 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5561,7 +5286,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 120.3452 173.99 0)
+			(at 124.1552 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5572,7 +5297,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 119.38 170.18 0)
+			(at 123.19 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5583,7 +5308,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 119.38 170.18 0)
+			(at 123.19 162.56 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5603,6 +5328,84 @@
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
 					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 165.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "78aaed1b-ba6f-4257-8bcc-64838bf3e8ab")
+		(property "Reference" "#PWR04"
+			(at 101.6 171.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 170.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 101.6 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dc401f3a-e11c-474d-aed0-80a802a048cc")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -5887,7 +5690,7 @@
 			)
 		)
 		(property "Value" "100 nF, X7R, ±10%"
-			(at 137.668 171.958 0)
+			(at 133.604 172.72 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6984,87 +6787,6 @@
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
 					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 43.18 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "fa60f77f-3a67-4cf0-9cb9-3bf49ba76346")
-		(property "Reference" "C4"
-			(at 37.084 118.872 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1.0 µF, X5R, ±5%"
-			(at 35.306 122.428 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 44.1452 123.19 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.johansondielectrics.com/part/QSCF500Q1R2B1GV001T/pdf/"
-			(at 43.18 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 43.18 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "67c7d918-1d8b-4c4e-892c-70182133f449")
-		)
-		(pin "2"
-			(uuid "668074e5-508f-4dfb-b9e1-324938fc3568")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "C4")
 					(unit 1)
 				)
 			)

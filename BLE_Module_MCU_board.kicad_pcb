@@ -242,7 +242,7 @@
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "00fc14d9-ce90-443f-bdfc-8cb40be022c6")
-		(at 109.455 119.3)
+		(at 109.155 109.4)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C7"
@@ -1296,7 +1296,7 @@
 			(uuid "f7476bd0-a0b5-456f-8d30-f125296a8402")
 		)
 		(fp_text user "${REFERENCE}"
-			(at -20.73 -30.905 0)
+			(at -1.425 -1.25 0)
 			(layer "F.Fab")
 			(uuid "cfd812b7-1bb6-4bd1-b564-f0ee5f82ce2a")
 			(effects
@@ -1758,7 +1758,6 @@
 			)
 		)
 		(property ki_fp_filters "C_*")
-		(path "/fa60f77f-3a67-4cf0-9cb9-3bf49ba76346")
 		(sheetname "/")
 		(sheetfile "BLE_Module_MCU_board.kicad_sch")
 		(units
@@ -1916,7 +1915,6 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
-		(path "/2b1f7858-58fc-4ef6-a676-8ee96d37c51a")
 		(sheetname "/")
 		(sheetfile "BLE_Module_MCU_board.kicad_sch")
 		(units
@@ -2390,7 +2388,7 @@
 	(footprint "Connector_PinHeader_1.00mm:PinHeader_1x05_P1.00mm_Vertical"
 		(layer "F.Cu")
 		(uuid "98f40c35-78e4-4ac6-8012-167499d44c74")
-		(at 72.5 102.2)
+		(at 61.9 103.1)
 		(descr "Through hole straight pin header, 1x05, 1.00mm pitch, single row")
 		(tags "Through hole pin header THT 1x05 1.00mm single row")
 		(property "Reference" "J2"
@@ -3219,7 +3217,6 @@
 			)
 		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
-		(path "/379b154a-bf63-46bf-a791-ffa7b32effc2")
 		(sheetname "/")
 		(sheetfile "BLE_Module_MCU_board.kicad_sch")
 		(units
@@ -3296,10 +3293,168 @@
 			)
 		)
 	)
+	(footprint "Capacitor_SMD:C_0402_1005Metric"
+		(layer "F.Cu")
+		(uuid "b9657f45-ac37-4319-a1b1-13bad40a591d")
+		(at 75.035 126.085)
+		(descr "Capacitor SMD 0402 (1005 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
+		(tags "capacitor")
+		(property "Reference" "C4"
+			(at 0 -1.16 0)
+			(layer "F.SilkS")
+			(uuid "b92a22c0-89a1-4565-ae9b-ece6e2bdd7b6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "1.0 µF, X5R, ±5%"
+			(at 0 1.16 0)
+			(layer "F.Fab")
+			(uuid "3c4b6fc8-eb68-4f1a-9477-d40fc5cd2775")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.johansondielectrics.com/part/QSCF500Q1R2B1GV001T/pdf/"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee5ccc09-72f0-4b3d-b369-0a7d97b299b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "553260ad-f5dc-4467-ad5e-378c13934d1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d25c0f13-bc01-4b4a-82a0-1be97d3b07db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "C_*")
+		(path "/404cb8e6-01f8-4819-9c24-169adebb0b0a")
+		(sheetname "/")
+		(sheetfile "BLE_Module_MCU_board.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.107836 -0.36)
+			(end 0.107836 -0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "92b2c553-d0dc-47a5-a566-2e3747e15e9b")
+		)
+		(fp_line
+			(start -0.107836 0.36)
+			(end 0.107836 0.36)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ee28f6c8-8656-4476-ad8c-a9ac8bbb5cbb")
+		)
+		(fp_rect
+			(start -0.91 -0.46)
+			(end 0.91 0.46)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "10b57369-da5c-4d61-89f2-4c355808548b")
+		)
+		(fp_rect
+			(start -0.5 -0.25)
+			(end 0.5 0.25)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "c0e8c884-1c7c-4e38-966f-d43bd29f56fe")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "706a650c-c61a-4644-affc-fbd772afecc7")
+			(effects
+				(font
+					(size 0.25 0.25)
+					(thickness 0.04)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "Net-(U1-DEC4)")
+			(pintype "passive")
+			(uuid "a2fedbaa-eb89-4079-8e54-3a351c793de9")
+		)
+		(pad "2" smd roundrect
+			(at 0.48 0)
+			(size 0.56 0.62)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(net "GND")
+			(pintype "passive")
+			(uuid "ba3388a6-0a1c-4fdd-ab67-60c666a04cd9")
+		)
+		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
 	(footprint "Capacitor_SMD:C_0201_0603Metric"
 		(layer "F.Cu")
 		(uuid "dd064cdf-ef88-48ec-b52b-853908247361")
-		(at 104.155 119.3)
+		(at 106.755 115.6)
 		(descr "Capacitor SMD 0201 (0603 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: https://www.vishay.com/docs/20052/crcw0201e3.pdf)")
 		(tags "capacitor")
 		(property "Reference" "C8"
@@ -3555,7 +3710,7 @@
 			(unit
 				(name "A")
 				(pins "B2" "A1" "D7" "C7" "C6" "D6" "E6" "E7" "F7" "F6" "G7" "G6" "G5"
-					"F4" "H6" "G4" "H5" "H4" "H3" "G3" "H2" "F3" "G2" "A6" "B6" "C2" "A2"
+					"F4" "H6" "G4" "H5" "H4" "H3" "G3" "H2" "F3" "G2" "B6" "A6" "C2" "A2"
 					"A7" "H7" "B7" "G1" "F1" "H1" "D1" "F2" "E2" "E1" "B3" "D3" "B4" "A3"
 					"A4" "A5" "B5" "D2" "C4" "C5" "E3" "F5"
 				)
@@ -4253,7 +4408,7 @@
 			(at 0.8 -1.4)
 			(size 0.2 0.2)
 			(layers "F.Cu" "F.Paste")
-			(net "/DEC4")
+			(net "Net-(U1-DEC4)")
 			(pinfunction "DEC4_A6")
 			(pintype "passive")
 			(uuid "db066c7e-46bd-45d8-80ca-189a24d6d4ea")
@@ -4307,7 +4462,7 @@
 			(at 0.8 -1)
 			(size 0.2 0.2)
 			(layers "F.Cu" "F.Paste")
-			(net "/DCC")
+			(net "/DEC4")
 			(pinfunction "DCC_B6")
 			(pintype "power_out")
 			(uuid "d4b4f9af-6207-4942-8f01-cea834be3c1d")
