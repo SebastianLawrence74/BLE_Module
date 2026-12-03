@@ -2324,6 +2324,24 @@
 						)
 					)
 				)
+				(pin no_connect line
+					(at 27.94 13.97 180)
+					(length 5.08)
+					(name "NC"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "C3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
 				(pin power_in line
 					(at 27.94 -33.02 180)
 					(length 5.08)
@@ -2777,13 +2795,19 @@
 	)
 	(text "Antenna"
 		(exclude_from_sim no)
-		(at 169.926 73.406 0)
+		(at 182.626 67.818 0)
 		(effects
 			(font
 				(size 2.54 2.54)
 			)
 		)
 		(uuid "d6bc861c-462f-4ed3-9528-514ff49bd9e8")
+	)
+	(junction
+		(at 175.26 82.55)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1086898b-8c21-433e-8b19-dca5c48c03f6")
 	)
 	(junction
 		(at 146.05 121.92)
@@ -2802,18 +2826,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "262f5d67-62f8-4e02-84df-4afecac1b5a1")
-	)
-	(junction
-		(at 166.37 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2da2effd-7468-4031-9b1b-e90632b83520")
-	)
-	(junction
-		(at 166.37 114.3)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2effe9a4-db66-427e-bb7c-8e940df5c255")
 	)
 	(junction
 		(at 71.12 46.99)
@@ -2862,6 +2874,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee57f4df-7e27-4daf-a4cb-41f0c679f3ed")
+	)
+	(junction
+		(at 175.26 93.98)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2c96a49-e9d9-4814-a49f-599c1e3b8407")
 	)
 	(no_connect
 		(at 90.17 111.76)
@@ -3001,13 +3019,13 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 73.66) (xy 152.4 73.66)
+			(xy 157.48 93.98) (xy 157.48 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0ce2c145-fac9-45b6-8119-1d3919fbb9fa")
+		(uuid "0efbb980-25d2-49ed-863b-665ffdf62833")
 	)
 	(wire
 		(pts
@@ -3018,6 +3036,16 @@
 			(type default)
 		)
 		(uuid "0eff779b-6c7c-4a13-b31c-d836bfa9ef5e")
+	)
+	(wire
+		(pts
+			(xy 175.26 90.17) (xy 175.26 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "126cfb93-df92-496f-9ce3-543aa7b487f5")
 	)
 	(wire
 		(pts
@@ -3041,26 +3069,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 91.44) (xy 166.37 95.25)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1ea6bfb7-6a02-484a-9762-9179ec213bf3")
-	)
-	(wire
-		(pts
-			(xy 166.37 81.28) (xy 166.37 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "25fe58d9-640e-41f1-8d03-772834fcf051")
-	)
-	(wire
-		(pts
 			(xy 77.47 53.34) (xy 90.17 53.34)
 		)
 		(stroke
@@ -3071,16 +3079,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 81.28) (xy 160.02 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "31068fc3-dc31-4e3f-ba36-1bfec589c28e")
-	)
-	(wire
-		(pts
 			(xy 146.05 62.23) (xy 160.02 62.23)
 		)
 		(stroke
@@ -3088,16 +3086,6 @@
 			(type default)
 		)
 		(uuid "3bdcc278-4d05-4265-9341-66e2bf2fb4f6")
-	)
-	(wire
-		(pts
-			(xy 166.37 81.28) (xy 179.07 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3d4ad637-2e55-451a-81d4-21a7563fac95")
 	)
 	(wire
 		(pts
@@ -3128,6 +3116,16 @@
 			(type default)
 		)
 		(uuid "419dd52f-5a3f-41db-8b3a-84864d890ff9")
+	)
+	(wire
+		(pts
+			(xy 157.48 82.55) (xy 209.55 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45b2dd4d-2c2e-434b-ba4e-5bde3c97f555")
 	)
 	(wire
 		(pts
@@ -3221,16 +3219,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 114.3) (xy 166.37 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "763fb6f3-893d-4207-b37a-fad7c5fa42bb")
-	)
-	(wire
-		(pts
 			(xy 146.05 119.38) (xy 146.05 121.92)
 		)
 		(stroke
@@ -3261,7 +3249,7 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 114.3) (xy 166.37 114.3)
+			(xy 146.05 114.3) (xy 157.48 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3301,6 +3289,16 @@
 	)
 	(wire
 		(pts
+			(xy 217.17 82.55) (xy 242.57 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a5ef2a8a-83a0-4f50-bdd6-3bcdbd0eb32f")
+	)
+	(wire
+		(pts
 			(xy 72.39 72.39) (xy 72.39 69.85)
 		)
 		(stroke
@@ -3308,6 +3306,16 @@
 			(type default)
 		)
 		(uuid "a92c68e9-a852-45a7-938a-2098585ee4cc")
+	)
+	(wire
+		(pts
+			(xy 157.48 73.66) (xy 146.05 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aff627e7-9f11-43d4-bce3-9f2570ed0fe7")
 	)
 	(wire
 		(pts
@@ -3331,6 +3339,16 @@
 	)
 	(wire
 		(pts
+			(xy 157.48 74.93) (xy 157.48 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbf388ac-91ae-48c2-bc2a-17b045ee1db8")
+	)
+	(wire
+		(pts
 			(xy 90.17 66.04) (xy 80.01 66.04)
 		)
 		(stroke
@@ -3348,16 +3366,6 @@
 			(type default)
 		)
 		(uuid "bd820258-b670-4c6a-89bf-64ae9e9b1c99")
-	)
-	(wire
-		(pts
-			(xy 152.4 73.66) (xy 152.4 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd8f0369-5e87-49ca-ad02-a5521f476fb7")
 	)
 	(wire
 		(pts
@@ -3408,6 +3416,16 @@
 			(type default)
 		)
 		(uuid "db325243-5149-4d69-ae9e-8f4d6f00736e")
+	)
+	(wire
+		(pts
+			(xy 157.48 93.98) (xy 175.26 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dca1936f-a9dc-45b9-9616-83dab1e2aeb1")
 	)
 	(wire
 		(pts
@@ -3499,6 +3517,16 @@
 		)
 		(uuid "06541f8e-3609-477c-a2e3-b3bd136c0944")
 	)
+	(label "RF"
+		(at 232.41 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0f8f7c2e-887a-44f1-8272-f84f97b8fa74")
+	)
 	(label "XC1"
 		(at 83.82 50.8 0)
 		(effects
@@ -3569,16 +3597,6 @@
 		)
 		(uuid "5fc2044a-f94d-479f-9af0-a63e7da32190")
 	)
-	(label "ANT"
-		(at 151.13 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "718c1c54-b70c-445d-aa81-76a9588e03f2")
-	)
 	(label "XC2"
 		(at 73.66 57.15 0)
 		(effects
@@ -3588,6 +3606,16 @@
 			(justify left bottom)
 		)
 		(uuid "7d7ebe07-f602-4794-aceb-fb126dcd8ffc")
+	)
+	(label "AMN"
+		(at 189.23 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "80d9467a-f107-4700-b8b4-f17e2134cdcf")
 	)
 	(label "DEC4"
 		(at 101.6 153.67 90)
@@ -3608,6 +3636,16 @@
 			(justify right bottom)
 		)
 		(uuid "9cb59e67-2abb-446f-b6ff-585fb3ffb6d4")
+	)
+	(label "50_GCPW"
+		(at 152.4 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb06ab40-09ca-4e3b-abb0-9f35bc4912e1")
 	)
 	(label "XL1"
 		(at 76.2 62.23 0)
@@ -4023,99 +4061,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 166.37 87.63 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2e8b9ef4-dcfa-43d8-ba91-286c01e29314")
-		(property "Reference" "C5"
-			(at 170.18 86.3599 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1.2 pF ±0.1pF 50V"
-			(at 170.18 88.8999 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 167.3352 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.digikey.com/en/products/detail/johanson-technology-inc/QSCF500Q1R2B1GV001T/1561523?s=N4IgTCBcDaIKwAYECUEHYDKBGZYBCAagCwAqIAugL5A"
-			(at 166.37 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 166.37 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DigiKey_Part_Number" "500R07S1R2BV4T"
-			(at 166.37 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2d5e505f-23b0-4192-85e5-6b081e26ae99")
-		)
-		(pin "1"
-			(uuid "3ca60b7a-2ceb-4131-9333-c8e6525e4263")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "NRF52832-CIAA-R:NRF52832-CIAA-R")
 		(at 118.11 81.28 0)
 		(unit 1)
@@ -4377,6 +4322,9 @@
 		)
 		(pin "H7"
 			(uuid "07597d3d-7f6e-4b42-9ee3-de39fef61db7")
+		)
+		(pin "C3"
+			(uuid "76c2ad09-bfc4-481d-9614-4513e5da8593")
 		)
 		(instances
 			(project "BLE_Module_MCU_board"
@@ -4705,7 +4653,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 156.21 81.28 90)
+		(at 213.36 82.55 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4713,9 +4661,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "53c72997-b28d-4866-9334-2309c73ded12")
+		(uuid "59841037-db0b-4a00-9a8a-8d04f92b9463")
 		(property "Reference" "L3"
-			(at 156.21 76.2 90)
+			(at 213.36 77.47 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4725,7 +4673,7 @@
 			)
 		)
 		(property "Value" "3.3 nH, ±0.3nH, 300 mA"
-			(at 158.496 78.486 90)
+			(at 215.646 79.756 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4735,7 +4683,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 156.21 81.28 0)
+			(at 213.36 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4746,7 +4694,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 156.21 81.28 0)
+			(at 213.36 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4757,7 +4705,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 156.21 81.28 0)
+			(at 213.36 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4768,7 +4716,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "L-07C3N3SV6T"
-			(at 156.21 81.28 90)
+			(at 213.36 82.55 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4779,10 +4727,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c9c00cc-08fd-4c18-80ac-08a3c189871a")
+			(uuid "d8772b80-204e-46d6-a8cf-340eff5ece35")
 		)
 		(pin "2"
-			(uuid "c234b668-fa3d-4a55-91a2-f75b81e53a26")
+			(uuid "7375ac74-0aa2-4747-b5a6-8e7b095118a2")
 		)
 		(instances
 			(project "BLE_Module_MCU_board"
@@ -5579,6 +5527,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 175.26 99.06 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "9560587b-bc0e-45be-9322-ea61396b4ce4")
+		(property "Reference" "#PWR018"
+			(at 175.26 105.41 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 175.26 104.14 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 175.26 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 175.26 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 175.26 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "cefe2563-89fa-44fd-b3cf-606e0960addb")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "#PWR018")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_name "Crystal_Small_1")
 		(lib_id "Device:Crystal_Small")
 		(at 71.12 52.07 90)
@@ -5759,6 +5785,98 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 157.48 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1bc8894-a909-42f2-b5b5-d7518b14f840")
+		(property "Reference" "C5"
+			(at 161.29 77.4699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1.2 pF ±0.1pF 50V"
+			(at 151.13 79.502 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
+			(at 158.4452 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.digikey.com/en/products/detail/johanson-technology-inc/QSCF500Q1R2B1GV001T/1561523?s=N4IgTCBcDaIKwAYECUEHYDKBGZYBCAagCwAqIAugL5A"
+			(at 157.48 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 157.48 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_Part_Number" "500R07S1R2BV4T"
+			(at 157.48 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "77401f78-59ec-4b8e-b00c-cbd911330491")
+		)
+		(pin "1"
+			(uuid "0b9d13b4-f3f7-49d3-8c07-bbf1a56a807e")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "C5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 119.38 40.64 0)
 		(unit 1)
@@ -5837,6 +5955,99 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:L")
+		(at 175.26 86.36 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b4962bd2-6070-4a0e-a5c3-d274f61c6329")
+		(property "Reference" "L1"
+			(at 176.53 85.0899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "2.7 nH, ±0.3nH, 300 mA"
+			(at 176.53 87.6299 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
+			(at 175.26 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.johansontechnology.com/docs/2893/jti-cat-rf-ind_HP0cWdS.pdf"
+			(at 175.26 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Inductor"
+			(at 175.26 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "DigiKey_Part_Number" "L-07C2N7SV6T"
+			(at 175.26 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bc679137-9285-4fc7-afe3-687bf8da50fc")
+		)
+		(pin "2"
+			(uuid "6428e0c4-2ae8-4214-9604-736dacd1f8ad")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 36.83 67.31 0)
 		(unit 1)
@@ -5909,177 +6120,6 @@
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
 					(reference "#PWR02")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 166.37 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "cd5ab56c-c0cd-49a8-8921-c9dbfcfa5ee0")
-		(property "Reference" "#PWR015"
-			(at 166.37 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 166.37 119.38 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 166.37 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 166.37 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "413d8614-d9dd-45af-8fcc-7a59dea0a5cb")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "#PWR015")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:L")
-		(at 166.37 99.06 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ce9ffe93-634c-4103-92cc-a360d638a8a0")
-		(property "Reference" "L1"
-			(at 167.64 97.7899 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.7 nH, ±0.3nH, 300 mA"
-			(at 167.64 100.3299 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 166.37 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.johansontechnology.com/docs/2893/jti-cat-rf-ind_HP0cWdS.pdf"
-			(at 166.37 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Inductor"
-			(at 166.37 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "DigiKey_Part_Number" "L-07C2N7SV6T"
-			(at 166.37 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "351b6d9e-cafe-45c5-b9b0-44a8a6ebe306")
-		)
-		(pin "2"
-			(uuid "9f177d57-05b4-4797-b101-75ec6e388e33")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "L1")
 					(unit 1)
 				)
 			)
@@ -6168,7 +6208,7 @@
 	)
 	(symbol
 		(lib_id "2450AT18B100E:2450AT18B100E")
-		(at 181.61 81.28 0)
+		(at 245.11 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6179,7 +6219,7 @@
 		(fields_autoplaced yes)
 		(uuid "d6479f34-43b1-4999-82d5-a3c830c97bcb")
 		(property "Reference" "E1"
-			(at 184.15 79.6924 0)
+			(at 247.65 80.9624 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6190,7 +6230,7 @@
 			)
 		)
 		(property "Value" "2450AT18B100E"
-			(at 184.15 82.2324 0)
+			(at 247.65 83.5024 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6201,7 +6241,7 @@
 			)
 		)
 		(property "Footprint" "footprints:XDCR_2450AT18B100E"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6213,7 +6253,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.johansontechnology.com/docs/1187/2450AT18B100_X8XXogU.pdf"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6224,7 +6264,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6235,7 +6275,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "2450AT18B0100001E"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6247,7 +6287,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/2450AT18B100E/Johanson/view-part/?ref=snap"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6259,7 +6299,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.4 mm"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6271,7 +6311,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6283,7 +6323,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/2450AT18B100E/Johanson/view-part/?ref=eda"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6295,7 +6335,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendation"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6307,7 +6347,7 @@
 			)
 		)
 		(property "PARTREV" "4.0"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6319,7 +6359,7 @@
 			)
 		)
 		(property "MF" "Johanson Technology"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6331,7 +6371,7 @@
 			)
 		)
 		(property "MP" "2450AT18B100E"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6343,7 +6383,7 @@
 			)
 		)
 		(property "Description_1" "2.4GHz - Chip RF Antenna 2.4GHz ~ 2.5GHz 0.5dBi Solder Surface Mount"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6355,7 +6395,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Johanson Technology"
-			(at 181.61 81.28 0)
+			(at 245.11 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
