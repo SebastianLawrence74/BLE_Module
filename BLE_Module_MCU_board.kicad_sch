@@ -3161,6 +3161,16 @@
 	)
 	(wire
 		(pts
+			(xy 123.19 132.08) (xy 123.19 158.75)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "582e0f00-0c37-4c2a-af6e-2602771eb80e")
+	)
+	(wire
+		(pts
 			(xy 146.05 121.92) (xy 146.05 124.46)
 		)
 		(stroke
@@ -3441,16 +3451,6 @@
 	)
 	(wire
 		(pts
-			(xy 123.19 132.08) (xy 123.19 158.75)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f031655d-b483-4210-b387-352bc214fe2c")
-	)
-	(wire
-		(pts
 			(xy 146.05 116.84) (xy 146.05 119.38)
 		)
 		(stroke
@@ -3520,7 +3520,7 @@
 		(uuid "21db4863-821a-4594-a555-eddb1045272d")
 	)
 	(label "DEC2"
-		(at 123.19 149.86 270)
+		(at 123.19 148.59 270)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3588,6 +3588,16 @@
 			(justify left bottom)
 		)
 		(uuid "7d7ebe07-f602-4794-aceb-fb126dcd8ffc")
+	)
+	(label "DEC4"
+		(at 101.6 153.67 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8184a738-d91b-494b-95eb-1962c968605a")
 	)
 	(label "DEC3"
 		(at 111.76 157.48 270)
