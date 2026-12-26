@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 2,
+          "border_display_style": 0,
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
@@ -60,12 +60,12 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.3,
           "min_island_area": 10.0,
-          "min_thickness": 0.25,
+          "min_thickness": 0.15,
           "pad_connection": 1,
-          "remove_islands": 0,
-          "thermal_relief_gap": 0.5,
+          "remove_islands": 1,
+          "thermal_relief_gap": 0.2,
           "thermal_relief_spoke_width": 0.5
         }
       },
@@ -150,7 +150,7 @@
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.5,
         "min_groove_width": 0.0,
-        "min_hole_clearance": 0.25,
+        "min_hole_clearance": 0.15,
         "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.5,
         "min_microvia_drill": 0.1,
@@ -253,6 +253,14 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.5,
+          "drill": 0.25
+        },
+        {
+          "diameter": 0.6,
+          "drill": 0.3
         },
         {
           "diameter": 0.65,
@@ -790,7 +798,7 @@
         "uuid": "39ffec1e-24b9-4907-8282-932bd0a2efec"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR3-4,#PWR6,#PWR9,#PWR11,#PWR13-18,C4-5,J2,L1,L3-4,TP1-5,U1,X1",
+    "used_designators": "#FLG1-2,#PWR1,#PWR3-4,#PWR6,#PWR9,#PWR11,#PWR13-18,C4-5,J2,L1,L3-4,TP1-5,U1,X1",
     "variants": []
   },
   "sheets": [
