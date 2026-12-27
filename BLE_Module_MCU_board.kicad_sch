@@ -2765,7 +2765,7 @@
 	)
 	(text "Questions manufacturing\nwhat loss tangent\nCopper Finish\nSolder Mask Parameters"
 		(exclude_from_sim no)
-		(at 223.774 21.082 0)
+		(at 275.082 -34.798 0)
 		(effects
 			(font
 				(size 5.08 5.08)
