@@ -1333,6 +1333,292 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "MM8130-2600RB8:MM8130-2600RB8"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at -7.6393 5.6021 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "MM8130-2600RB8"
+				(at -7.6303 -15.2503 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "MM8130-2600RB8:MURATA_MM8130-2600RB8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MM8130-2600_Murata.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "SWF Connector Receptacle, Female Socket 50 Ohms Surface Mount Solder"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MM8130-2600_Murata.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Murata"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "1.5 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "MM8130-2600RB8"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "PARTREV" "E"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/MM8130-2600RB8/Murata/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "UNIT" "mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "MM8130-2600RB8_0_0"
+				(rectangle
+					(start -7.62 -12.7)
+					(end 7.62 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -12.7 2.54 0)
+					(length 5.08)
+					(name "IN"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin output line
+					(at 12.7 2.54 180)
+					(length 5.08)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -2.54 180)
+					(length 5.08)
+					(name "GND"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -5.08 180)
+					(length 5.08)
+					(name "GND__1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -7.62 180)
+					(length 5.08)
+					(name "GND__2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 12.7 -10.16 180)
+					(length 5.08)
+					(name "GND__3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "G4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "NRF52832-CIAA-R:NRF52832-CIAA-R"
 			(pin_names
 				(offset 1.016)
@@ -2763,7 +3049,7 @@
 		)
 		(uuid "652fbe61-3961-433e-b69d-057320949ec8")
 	)
-	(text "Questions manufacturing\nwhat loss tangent\nCopper Finish\nSolder Mask Parameters"
+	(text "Questions manufacturing\nwhat loss tangent\nCopper Finish"
 		(exclude_from_sim no)
 		(at 275.082 -34.798 0)
 		(effects
@@ -2784,10 +3070,22 @@
 		(uuid "d6bc861c-462f-4ed3-9528-514ff49bd9e8")
 	)
 	(junction
-		(at 175.26 82.55)
+		(at 184.15 92.71)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1086898b-8c21-433e-8b19-dca5c48c03f6")
+		(uuid "029c20f5-5806-46b7-9c48-90979dd98327")
+	)
+	(junction
+		(at 209.55 102.87)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "03d30d4a-87b6-49df-a5f9-174391a70cfc")
+	)
+	(junction
+		(at 184.15 87.63)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06bb54fe-b6ea-4dd0-a48b-b84dee52b6ea")
 	)
 	(junction
 		(at 146.05 121.92)
@@ -2832,6 +3130,18 @@
 		(uuid "5e2b5f17-8870-4705-93b3-98d47b4206d6")
 	)
 	(junction
+		(at 209.55 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8395fa5f-1092-437b-9b1b-9e459e53a734")
+	)
+	(junction
+		(at 184.15 90.17)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a613d872-1fb5-4e78-9123-82614af485f3")
+	)
+	(junction
 		(at 72.39 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2854,12 +3164,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee57f4df-7e27-4daf-a4cb-41f0c679f3ed")
-	)
-	(junction
-		(at 175.26 93.98)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f2c96a49-e9d9-4814-a49f-599c1e3b8407")
 	)
 	(no_connect
 		(at 90.17 111.76)
@@ -2979,6 +3283,26 @@
 	)
 	(wire
 		(pts
+			(xy 209.55 97.79) (xy 209.55 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "032c41eb-a465-4f7d-b0c1-a122d860a70e")
+	)
+	(wire
+		(pts
+			(xy 209.55 90.17) (xy 209.55 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0486013e-9a67-4d8f-b430-9f2f0837d2eb")
+	)
+	(wire
+		(pts
 			(xy 44.45 52.07) (xy 44.45 57.15)
 		)
 		(stroke
@@ -2999,7 +3323,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 93.98) (xy 157.48 114.3)
+			(xy 186.69 102.87) (xy 186.69 114.3)
 		)
 		(stroke
 			(width 0)
@@ -3019,16 +3343,6 @@
 	)
 	(wire
 		(pts
-			(xy 175.26 90.17) (xy 175.26 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "126cfb93-df92-496f-9ce3-543aa7b487f5")
-	)
-	(wire
-		(pts
 			(xy 101.6 132.08) (xy 101.6 157.48)
 		)
 		(stroke
@@ -3036,6 +3350,16 @@
 			(type default)
 		)
 		(uuid "143d2162-c932-4474-811c-e3d1d8734ab5")
+	)
+	(wire
+		(pts
+			(xy 209.55 88.9) (xy 241.3 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15dab75a-a1d2-4d80-a06a-1b0a084c0ecb")
 	)
 	(wire
 		(pts
@@ -3056,6 +3380,16 @@
 			(type default)
 		)
 		(uuid "2968befd-764a-4dde-b9d4-c03f45a8170d")
+	)
+	(wire
+		(pts
+			(xy 248.92 88.9) (xy 273.05 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31bdcee1-fe96-46eb-bacb-d9ffe0f6a947")
 	)
 	(wire
 		(pts
@@ -3099,7 +3433,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 82.55) (xy 209.55 82.55)
+			(xy 204.47 88.9) (xy 209.55 88.9)
 		)
 		(stroke
 			(width 0)
@@ -3189,6 +3523,16 @@
 	)
 	(wire
 		(pts
+			(xy 184.15 90.17) (xy 184.15 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bff57d6-0e0a-4dbb-b5d0-d4d3fd898765")
+	)
+	(wire
+		(pts
 			(xy 138.43 27.94) (xy 138.43 30.48)
 		)
 		(stroke
@@ -3196,6 +3540,36 @@
 			(type default)
 		)
 		(uuid "6db9021c-c1bc-4a92-a86d-f82a4154d301")
+	)
+	(wire
+		(pts
+			(xy 186.69 102.87) (xy 209.55 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75d3a648-f96d-4a4d-b281-6272b50c2f99")
+	)
+	(wire
+		(pts
+			(xy 154.94 80.01) (xy 154.94 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77beb33e-d789-4333-9b5f-0b9af86db416")
+	)
+	(wire
+		(pts
+			(xy 146.05 73.66) (xy 154.94 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b21a9d6-f05f-45d0-9bbb-4fe08c7aa030")
 	)
 	(wire
 		(pts
@@ -3229,16 +3603,6 @@
 	)
 	(wire
 		(pts
-			(xy 146.05 114.3) (xy 157.48 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ca08c0d-defd-4764-be29-9823beeec7e7")
-	)
-	(wire
-		(pts
 			(xy 52.07 57.15) (xy 71.12 57.15)
 		)
 		(stroke
@@ -3269,13 +3633,13 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 82.55) (xy 242.57 82.55)
+			(xy 184.15 80.01) (xy 204.47 80.01)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a5ef2a8a-83a0-4f50-bdd6-3bcdbd0eb32f")
+		(uuid "a76e7e8a-5ab4-4c66-8bfd-fb38bbf3616c")
 	)
 	(wire
 		(pts
@@ -3286,16 +3650,6 @@
 			(type default)
 		)
 		(uuid "a92c68e9-a852-45a7-938a-2098585ee4cc")
-	)
-	(wire
-		(pts
-			(xy 157.48 73.66) (xy 146.05 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "aff627e7-9f11-43d4-bce3-9f2570ed0fe7")
 	)
 	(wire
 		(pts
@@ -3319,7 +3673,7 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 74.93) (xy 157.48 73.66)
+			(xy 204.47 81.28) (xy 204.47 80.01)
 		)
 		(stroke
 			(width 0)
@@ -3356,6 +3710,16 @@
 			(type default)
 		)
 		(uuid "bf4564fa-499e-4b1b-93b1-77fe076a0148")
+	)
+	(wire
+		(pts
+			(xy 158.75 80.01) (xy 154.94 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc98a40e-6d3e-417a-a691-e8a7ef39c10e")
 	)
 	(wire
 		(pts
@@ -3399,16 +3763,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 93.98) (xy 175.26 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dca1936f-a9dc-45b9-9616-83dab1e2aeb1")
-	)
-	(wire
-		(pts
 			(xy 52.07 46.99) (xy 71.12 46.99)
 		)
 		(stroke
@@ -3429,6 +3783,16 @@
 	)
 	(wire
 		(pts
+			(xy 146.05 114.3) (xy 186.69 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e16aedb2-7a43-44ae-a79b-3a2237c86182")
+	)
+	(wire
+		(pts
 			(xy 71.12 46.99) (xy 71.12 49.53)
 		)
 		(stroke
@@ -3436,6 +3800,16 @@
 			(type default)
 		)
 		(uuid "e1c54d7e-e5a8-4efa-9c61-c4448fa954b4")
+	)
+	(wire
+		(pts
+			(xy 184.15 85.09) (xy 184.15 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3e8d826-f97c-4957-9597-a00d99fe750e")
 	)
 	(wire
 		(pts
@@ -3497,8 +3871,8 @@
 		)
 		(uuid "06541f8e-3609-477c-a2e3-b3bd136c0944")
 	)
-	(label "RF"
-		(at 232.41 82.55 0)
+	(label "RF_ANT"
+		(at 261.62 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3526,6 +3900,16 @@
 			(justify right bottom)
 		)
 		(uuid "21db4863-821a-4594-a555-eddb1045272d")
+	)
+	(label "RF_Test"
+		(at 193.04 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2646b73a-1c00-4a3c-8cdd-0d6e82eb9cd5")
 	)
 	(label "DEC2"
 		(at 123.19 148.59 270)
@@ -3587,8 +3971,8 @@
 		)
 		(uuid "7d7ebe07-f602-4794-aceb-fb126dcd8ffc")
 	)
-	(label "AMN"
-		(at 189.23 82.55 0)
+	(label "RF_AMN"
+		(at 224.79 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3617,8 +4001,8 @@
 		)
 		(uuid "9cb59e67-2abb-446f-b6ff-585fb3ffb6d4")
 	)
-	(label "50_GCPW"
-		(at 152.4 73.66 0)
+	(label "RF_MCU"
+		(at 149.86 73.66 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4395,6 +4779,84 @@
 	)
 	(symbol
 		(lib_id "power:GND")
+		(at 184.15 92.71 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3a48b6a2-8b4e-458c-987f-8dfc52b22d33")
+		(property "Reference" "#PWR01"
+			(at 184.15 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 184.15 97.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 184.15 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 184.15 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 184.15 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "31fe22f0-0ae2-4dce-aa6a-2d8ac7ba7783")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "#PWR01")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
 		(at 111.76 173.99 0)
 		(unit 1)
 		(body_style 1)
@@ -4633,7 +5095,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 213.36 82.55 90)
+		(at 245.11 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4643,7 +5105,7 @@
 		(dnp no)
 		(uuid "59841037-db0b-4a00-9a8a-8d04f92b9463")
 		(property "Reference" "L2"
-			(at 213.36 77.47 90)
+			(at 243.586 83.566 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4653,7 +5115,7 @@
 			)
 		)
 		(property "Value" "3.3 nH, ±0.3nH, 300 mA"
-			(at 215.646 79.756 90)
+			(at 246.888 86.106 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4663,7 +5125,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 213.36 82.55 0)
+			(at 245.11 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4674,7 +5136,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 213.36 82.55 0)
+			(at 245.11 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4685,7 +5147,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 213.36 82.55 0)
+			(at 245.11 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4696,7 +5158,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "L-07C3N3SV6T"
-			(at 213.36 82.55 90)
+			(at 245.11 88.9 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5508,7 +5970,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 175.26 99.06 0)
+		(at 209.55 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5519,7 +5981,7 @@
 		(fields_autoplaced yes)
 		(uuid "9560587b-bc0e-45be-9322-ea61396b4ce4")
 		(property "Reference" "#PWR018"
-			(at 175.26 105.41 0)
+			(at 209.55 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5530,7 +5992,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 175.26 104.14 0)
+			(at 209.55 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5540,7 +6002,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 175.26 99.06 0)
+			(at 209.55 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5551,7 +6013,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 175.26 99.06 0)
+			(at 209.55 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5562,7 +6024,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 175.26 99.06 0)
+			(at 209.55 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5766,7 +6228,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 157.48 78.74 0)
+		(at 204.47 85.09 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5776,7 +6238,7 @@
 		(dnp no)
 		(uuid "a1bc8894-a909-42f2-b5b5-d7518b14f840")
 		(property "Reference" "C3"
-			(at 161.29 77.4699 0)
+			(at 208.28 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5787,7 +6249,7 @@
 			)
 		)
 		(property "Value" "1.2 pF ±0.1pF 50V"
-			(at 151.13 79.502 0)
+			(at 205.486 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5798,7 +6260,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 158.4452 82.55 0)
+			(at 205.4352 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5809,7 +6271,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.digikey.com/en/products/detail/johanson-technology-inc/QSCF500Q1R2B1GV001T/1561523?s=N4IgTCBcDaIKwAYECUEHYDKBGZYBCAagCwAqIAugL5A"
-			(at 157.48 78.74 0)
+			(at 204.47 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5820,7 +6282,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 157.48 78.74 0)
+			(at 204.47 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5831,7 +6293,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "500R07S1R2BV4T"
-			(at 157.48 78.74 0)
+			(at 204.47 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5936,7 +6398,7 @@
 	)
 	(symbol
 		(lib_id "Device:L")
-		(at 175.26 86.36 0)
+		(at 209.55 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -5947,7 +6409,7 @@
 		(fields_autoplaced yes)
 		(uuid "b4962bd2-6070-4a0e-a5c3-d274f61c6329")
 		(property "Reference" "L1"
-			(at 176.53 85.0899 0)
+			(at 210.82 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5958,7 +6420,7 @@
 			)
 		)
 		(property "Value" "2.7 nH, ±0.3nH, 300 mA"
-			(at 176.53 87.6299 0)
+			(at 210.82 95.2499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5969,7 +6431,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0402_1005Metric"
-			(at 175.26 86.36 0)
+			(at 209.55 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5980,7 +6442,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.johansontechnology.com/docs/2893/jti-cat-rf-ind_HP0cWdS.pdf"
-			(at 175.26 86.36 0)
+			(at 209.55 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5991,7 +6453,7 @@
 			)
 		)
 		(property "Description" "Inductor"
-			(at 175.26 86.36 0)
+			(at 209.55 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6002,7 +6464,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "L-07C2N7SV6T"
-			(at 175.26 86.36 0)
+			(at 209.55 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6188,7 +6650,7 @@
 	)
 	(symbol
 		(lib_id "2450AT18B100E:2450AT18B100E")
-		(at 245.11 82.55 0)
+		(at 275.59 88.9 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6199,7 +6661,7 @@
 		(fields_autoplaced yes)
 		(uuid "d6479f34-43b1-4999-82d5-a3c830c97bcb")
 		(property "Reference" "E1"
-			(at 247.65 80.9624 0)
+			(at 278.13 87.3124 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6210,7 +6672,7 @@
 			)
 		)
 		(property "Value" "2450AT18B100E"
-			(at 247.65 83.5024 0)
+			(at 278.13 89.8524 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6221,7 +6683,7 @@
 			)
 		)
 		(property "Footprint" "footprints:XDCR_2450AT18B100E"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6233,7 +6695,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.johansontechnology.com/docs/1187/2450AT18B100_X8XXogU.pdf"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,7 +6706,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6255,7 +6717,7 @@
 			)
 		)
 		(property "DigiKey_Part_Number" "2450AT18B0100001E"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6267,7 +6729,7 @@
 			)
 		)
 		(property "SnapEDA_Link" "https://www.snapeda.com/parts/2450AT18B100E/Johanson/view-part/?ref=snap"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6279,7 +6741,7 @@
 			)
 		)
 		(property "MAXIMUM_PACKAGE_HEIGHT" "1.4 mm"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6291,7 +6753,7 @@
 			)
 		)
 		(property "Package" "None"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6303,7 +6765,7 @@
 			)
 		)
 		(property "Check_prices" "https://www.snapeda.com/parts/2450AT18B100E/Johanson/view-part/?ref=eda"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6315,7 +6777,7 @@
 			)
 		)
 		(property "STANDARD" "Manufacturer Recommendation"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6327,7 +6789,7 @@
 			)
 		)
 		(property "PARTREV" "4.0"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6339,7 +6801,7 @@
 			)
 		)
 		(property "MF" "Johanson Technology"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6351,7 +6813,7 @@
 			)
 		)
 		(property "MP" "2450AT18B100E"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6363,7 +6825,7 @@
 			)
 		)
 		(property "Description_1" "2.4GHz - Chip RF Antenna 2.4GHz ~ 2.5GHz 0.5dBi Solder Surface Mount"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6375,7 +6837,7 @@
 			)
 		)
 		(property "MANUFACTURER" "Johanson Technology"
-			(at 245.11 82.55 0)
+			(at 275.59 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6566,6 +7028,197 @@
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
 					(reference "#PWR011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MM8130-2600RB8:MM8130-2600RB8")
+		(at 171.45 82.55 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "dbac82af-9deb-4588-8030-f33264f65a1a")
+		(property "Reference" "J1"
+			(at 171.45 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MM8130-2600RB8"
+			(at 171.45 74.93 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "footprints:MURATA_MM8130-2600RB8"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/MM8130-2600_Murata.pdf"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "SWF Connector Receptacle, Female Socket 50 Ohms Surface Mount Solder"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/MM8130-2600_Murata.pdf"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Murata"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "1.5 mm"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "MM8130-2600RB8"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "PARTREV" "E"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/MM8130-2600RB8/Murata/view-part/"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "UNIT" "mm"
+			(at 171.45 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "30cd92c6-044f-42cc-8156-89065cd15527")
+		)
+		(pin "G3"
+			(uuid "5024ffee-495d-426a-99ae-3229a3e439b0")
+		)
+		(pin "G4"
+			(uuid "00bf6244-99a9-430f-9139-a7d0de3112e0")
+		)
+		(pin "G1"
+			(uuid "16cff41f-d975-40ad-b984-f0b446da4727")
+		)
+		(pin "G2"
+			(uuid "27f08189-d652-402e-a122-49cf0a8c962e")
+		)
+		(pin "2"
+			(uuid "8c230b42-b0e0-41da-bb79-b6271edb357e")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "J1")
 					(unit 1)
 				)
 			)
