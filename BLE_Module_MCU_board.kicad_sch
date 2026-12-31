@@ -347,7 +347,7 @@
 					(justify right)
 				)
 			)
-			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Horizontal"
+			(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x05_P1.00mm_Vertical"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -414,8 +414,19 @@
 			)
 			(symbol "Conn_01x05_Pin_1_1"
 				(rectangle
-					(start 0.8636 5.207)
-					(end 0 4.953)
+					(start 0.8636 10.287)
+					(end 0 10.033)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 6.477)
+					(end 0 6.223)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -436,19 +447,8 @@
 					)
 				)
 				(rectangle
-					(start 0.8636 0.127)
-					(end 0 -0.127)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(rectangle
-					(start 0.8636 -2.413)
-					(end 0 -2.667)
+					(start 0.8636 -1.143)
+					(end 0 -1.397)
 					(stroke
 						(width 0.1524)
 						(type default)
@@ -470,7 +470,19 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 5.08) (xy 0.8636 5.08)
+						(xy 1.27 10.16) (xy 0.8636 10.16)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 6.35) (xy 0.8636 6.35)
 					)
 					(stroke
 						(width 0.1524)
@@ -494,19 +506,7 @@
 				)
 				(polyline
 					(pts
-						(xy 1.27 0) (xy 0.8636 0)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+						(xy 1.27 -1.27) (xy 0.8636 -1.27)
 					)
 					(stroke
 						(width 0.1524)
@@ -529,7 +529,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 5.08 180)
+					(at 5.08 10.16 180)
 					(length 3.81)
 					(name "Pin_1"
 						(effects
@@ -547,7 +547,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 2.54 180)
+					(at 5.08 6.35 180)
 					(length 3.81)
 					(name "Pin_2"
 						(effects
@@ -565,7 +565,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 0 180)
+					(at 5.08 2.54 180)
 					(length 3.81)
 					(name "Pin_3"
 						(effects
@@ -583,7 +583,7 @@
 					)
 				)
 				(pin passive line
-					(at 5.08 -2.54 180)
+					(at 5.08 -1.27 180)
 					(length 3.81)
 					(name "Pin_4"
 						(effects
@@ -2012,7 +2012,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 30.48 13.97 180)
+					(at 30.48 21.59 180)
 					(length 5.08)
 					(name "P0_21/RESET"
 						(effects
@@ -2030,7 +2030,7 @@
 					)
 				)
 				(pin input clock
-					(at 30.48 19.05 180)
+					(at 30.48 17.78 180)
 					(length 5.08)
 					(name "SWDCLK"
 						(effects
@@ -2048,7 +2048,7 @@
 					)
 				)
 				(pin bidirectional line
-					(at 30.48 16.51 180)
+					(at 30.48 13.97 180)
 					(length 5.08)
 					(name "SWDIO"
 						(effects
@@ -2882,9 +2882,19 @@
 		)
 		(uuid "0f2b68b2-ae74-44dd-b9f0-7e24b747ad71")
 	)
+	(text "Remove copper grouynd pad\nVia sticht ground pad\nadd 2 mounting holes\nfillet\nzero ohm resstor jumper other trace if mess up impedance matching\nPut everything one side\nswitch smd swdconnector henry searched up\nbring vias stitched roudn rf lone closer trace\nmake traces sstraight out of mcu pads\nWorried about text thickness"
+		(exclude_from_sim no)
+		(at 204.47 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "25841a3c-ecd2-4557-832c-bd7ff12d03e3")
+	)
 	(text "SWD interface"
 		(exclude_from_sim no)
-		(at 159.766 53.086 0)
+		(at 164.338 45.974 0)
 		(effects
 			(font
 				(size 2.54 2.54)
@@ -2979,6 +2989,10 @@
 		(uuid "a613d872-1fb5-4e78-9123-82614af485f3")
 	)
 	(no_connect
+		(at 88.9 105.41)
+		(uuid "02853932-04de-4c76-9e5e-b6e075670e82")
+	)
+	(no_connect
 		(at 88.9 92.71)
 		(uuid "09f559df-f531-432e-98a9-195d56560e0f")
 	)
@@ -3024,7 +3038,7 @@
 	)
 	(no_connect
 		(at 88.9 102.87)
-		(uuid "5cc1cc65-4c09-4625-bd1d-91e6904228c9")
+		(uuid "5cfcf40e-6214-474c-bf81-3722cf6f4b41")
 	)
 	(no_connect
 		(at 149.86 85.09)
@@ -3081,10 +3095,6 @@
 	(no_connect
 		(at 149.86 97.79)
 		(uuid "e0b6a8ed-cf3a-444d-a4ed-4569bb45150f")
-	)
-	(no_connect
-		(at 88.9 105.41)
-		(uuid "ebb9d50b-9c0b-4faf-a912-2d2dcf758148")
 	)
 	(no_connect
 		(at 88.9 80.01)
@@ -3318,6 +3328,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 59.69) (xy 163.83 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a48ad923-9e68-4fe3-872e-92a07598b756")
+	)
+	(wire
+		(pts
 			(xy 199.39 83.82) (xy 219.71 83.82)
 		)
 		(stroke
@@ -3348,7 +3368,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 66.04) (xy 163.83 66.04)
+			(xy 149.86 63.5) (xy 163.83 63.5)
 		)
 		(stroke
 			(width 0)
@@ -3448,7 +3468,7 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 68.58) (xy 163.83 68.58)
+			(xy 149.86 67.31) (xy 163.83 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3488,6 +3508,16 @@
 	)
 	(wire
 		(pts
+			(xy 162.56 55.88) (xy 163.83 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e466c944-429b-4a01-99fb-1a56f737793f")
+	)
+	(wire
+		(pts
 			(xy 139.7 29.21) (xy 148.59 29.21)
 		)
 		(stroke
@@ -3506,26 +3536,6 @@
 		)
 		(uuid "fdba41c7-2cf4-4799-9748-6fd306abc440")
 	)
-	(label "RST"
-		(at 153.67 71.12 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "06541f8e-3609-477c-a2e3-b3bd136c0944")
-	)
-	(label "SWDCLK"
-		(at 153.67 66.04 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "0c701c7a-e371-4c69-8d9f-9d1ba8d8d00f")
-	)
 	(label "RF_ANT"
 		(at 273.05 92.71 0)
 		(effects
@@ -3535,6 +3545,16 @@
 			(justify left bottom)
 		)
 		(uuid "0f8f7c2e-887a-44f1-8272-f84f97b8fa74")
+	)
+	(label "SWDCLK"
+		(at 152.4 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11e9d4b0-eab8-402f-b259-b7ce96812809")
 	)
 	(label "XC1"
 		(at 82.55 64.77 0)
@@ -3576,6 +3596,16 @@
 		)
 		(uuid "346e02be-0fcd-49b2-9bd2-9666f4ecc665")
 	)
+	(label "RST"
+		(at 152.4 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4ea9ee12-225c-4984-a2b2-d2d343096855")
+	)
 	(label "RF_MCU"
 		(at 161.29 83.82 0)
 		(effects
@@ -3586,16 +3616,6 @@
 		)
 		(uuid "5114e3cb-0044-409c-b49a-e48bd908e56d")
 	)
-	(label "SWDIO"
-		(at 153.67 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "67438305-ab97-4d9e-8c4a-dcfe449d61b0")
-	)
 	(label "XC2"
 		(at 72.39 71.12 0)
 		(effects
@@ -3605,6 +3625,16 @@
 			(justify left bottom)
 		)
 		(uuid "7d7ebe07-f602-4794-aceb-fb126dcd8ffc")
+	)
+	(label "SWDIO"
+		(at 152.4 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7efcd9ce-c74b-4534-9b40-348956354049")
 	)
 	(label "RF_AMN"
 		(at 240.03 92.71 0)
@@ -3635,6 +3665,83 @@
 			(justify right bottom)
 		)
 		(uuid "9cb59e67-2abb-446f-b6ff-585fb3ffb6d4")
+	)
+	(symbol
+		(lib_id "power:VDD")
+		(at 162.56 55.88 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "02325585-8a36-460d-b171-bb589c0b616b")
+		(property "Reference" "#PWR013"
+			(at 162.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 159.258 54.356 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 162.56 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0437c08a-6a55-42c7-84c2-de2e1b1b939a")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "#PWR013")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -3709,84 +3816,6 @@
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
 					(reference "#PWR016")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 163.83 73.66 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "10faead1-f2ed-4858-b535-5610b6f034b1")
-		(property "Reference" "#PWR014"
-			(at 163.83 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 163.83 78.74 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0e1021d1-f5cb-41ab-a3be-f980c73cee50")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "#PWR014")
 					(unit 1)
 				)
 			)
@@ -4105,84 +4134,6 @@
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
 					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:VDD")
-		(at 163.83 63.5 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "39fd461d-2506-48a8-8931-344acdf88b72")
-		(property "Reference" "#PWR013"
-			(at 163.83 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "VDD"
-			(at 163.83 58.42 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"VDD\""
-			(at 163.83 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b7423c97-81a9-4db3-84a9-8c58d93eba61")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "#PWR013")
 					(unit 1)
 				)
 			)
@@ -6055,6 +6006,175 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 162.56 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ce0667e8-f703-42d1-ab28-956b6aaca577")
+		(property "Reference" "#PWR014"
+			(at 162.56 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 159.258 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 162.56 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5c1e58f3-d717-49c7-ab50-dc77507e3823")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "#PWR014")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x05_Pin")
+		(at 168.91 60.96 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ce1f6c12-e792-451c-8190-ce6db22bd209")
+		(property "Reference" "J2"
+			(at 170.18 59.6899 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Conn_01x05_Pin"
+			(at 170.18 62.2299 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x05_P1.00mm_Vertical"
+			(at 168.91 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 168.91 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x05, script generated"
+			(at 168.91 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "4"
+			(uuid "a9d8f9b5-bcc2-4be3-bea5-d8f46dc98b5a")
+		)
+		(pin "2"
+			(uuid "09cdbbfa-b474-460e-a81d-7ea653256a3d")
+		)
+		(pin "1"
+			(uuid "6152b9de-cfde-4e07-b619-394953600236")
+		)
+		(pin "5"
+			(uuid "b6cb5b7c-4009-4c22-9bf9-783ab5bedc7f")
+		)
+		(pin "3"
+			(uuid "195118b6-ccd5-444f-9241-dafc28273d61")
+		)
+		(instances
+			(project "BLE_Module_MCU_board"
+				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
+					(reference "J2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "2450AT18B100E:2450AT18B100E")
 		(at 281.94 92.71 0)
 		(unit 1)
@@ -6263,98 +6383,6 @@
 			(project "BLE_Module_MCU_board"
 				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
 					(reference "E1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector:Conn_01x05_Pin")
-		(at 168.91 68.58 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d657287d-0f8d-4176-828d-e7da4dd571e1")
-		(property "Reference" "J2"
-			(at 170.18 67.3099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "Conn_01x05_Pin"
-			(at 170.18 69.8499 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_1.00mm:PinHeader_1x05_P1.00mm_Vertical"
-			(at 168.91 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 168.91 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 168.91 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "4"
-			(uuid "0886c3d6-e1dc-417d-bf4b-ee9d7645de1e")
-		)
-		(pin "2"
-			(uuid "eb414fda-69f2-4e4d-976a-0361393063f7")
-		)
-		(pin "1"
-			(uuid "9b75c8df-e4e5-4aa5-b9cf-725c560f06f2")
-		)
-		(pin "5"
-			(uuid "c1a4ac20-57a4-4d4a-82cc-b55cfcf8ce16")
-		)
-		(pin "3"
-			(uuid "616a37df-c270-480b-8fc2-817e1c9c123c")
-		)
-		(instances
-			(project "BLE_Module_MCU_board"
-				(path "/39ffec1e-24b9-4907-8282-932bd0a2efec"
-					(reference "J2")
 					(unit 1)
 				)
 			)
