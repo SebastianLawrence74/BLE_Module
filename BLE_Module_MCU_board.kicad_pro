@@ -167,11 +167,11 @@
       },
       "teardrop_options": [
         {
-          "td_onpthpad": true,
+          "td_onpthpad": false,
           "td_onroundshapesonly": false,
-          "td_onsmdpad": true,
+          "td_onsmdpad": false,
           "td_ontrackend": true,
-          "td_onvia": true
+          "td_onvia": false
         }
       ],
       "teardrop_parameters": [
@@ -808,7 +808,7 @@
         "uuid": "39ffec1e-24b9-4907-8282-932bd0a2efec"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR1-6,#PWR8-9,#PWR11,#PWR13-22,C4-5,C10,D1-2,J1-2,L1,L3-4,TP1-5,U1-2,X1",
+    "used_designators": "#FLG1-2,#PWR1-6,#PWR8-9,#PWR11,#PWR13-22,C4-5,C10,D1-2,H1-2,J1-3,L1,L3-4,TP1-5,U1-2,X1",
     "variants": []
   },
   "sheets": [
